@@ -41,13 +41,15 @@ def main():
     print(f"{len(items)} repositories written to data.json")
 
 def check_images():
-    """Fail if any <img> in README.md does not return an image.
+    """Fail if any <img> or <source srcset> in README.md does not return an image.
 
     Run after every update: upstream repos rename or delete banners,
     and a 404 image is invisible in the Markdown source.
     """
     readme = os.path.join(os.path.dirname(__file__), "..", "README.md")
-    urls = sorted(set(re.findall(r'<img src="([^"]+)"', open(readme).read())))
+    text = open(readme).read()
+    urls = sorted(set(re.findall(r'<img src="([^"]+)"', text))
+                  | set(re.findall(r'<source[^>]+srcset="([^"]+)"', text)))
     broken = []
     for url in urls:
         req = urllib.request.Request(url, method="HEAD",
