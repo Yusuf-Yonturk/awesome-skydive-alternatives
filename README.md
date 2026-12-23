@@ -425,6 +425,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [wojiadexiaoming-copy/openmuse-win](https://github.com/wojiadexiaoming-copy/openmuse-win) | 1 | Python | Windows本地智能体已开源两月，整个关键词 #OpenAI Skydive |
 | [wuhene/freefall-windows](https://github.com/wuhene/freefall-windows) | 1 | Python | AI desktop control for Windows. Ask about your screen, speak commands and control apps with Codex or DeepSeek Harness. Windows 语音操控、屏幕问答与跨应用操作。 |
 | [Yajur-Veda/agastya](https://github.com/Yajur-Veda/agastya) | 1 | Python | Agastya (अगस्त्य) — Open-source, model-agnostic voice & screen AI agent for macOS |
+| [Yusuf-Yonturk/skytux](https://github.com/Yusuf-Yonturk/skytux) | 1 | Python | MCP server that lets Claude Code see and control the windows you allow on KDE Plasma 6 and GNOME Wayland. No voice mode. |
 | [zaiqltd/skydive-mcp](https://github.com/zaiqltd/skydive-mcp) | 1 | Python | MCP server for macOS that lets Claude, Cursor and other MCP clients run tasks in ChatGPT's Skydive computer-use mode. |
 | [zaneliglhf-hash/voice-wake-for-skydive](https://github.com/zaneliglhf-hash/voice-wake-for-skydive) | 1 | Swift | 喊一声 Jarvis，让 Mac 上的 ChatGPT Skydive 开始听你说话。战甲另购。 · Hands-free voice launch with macOS Voice Control and Shortcuts. |
 | [zzm1234560621-prog/skydive-ds](https://github.com/zzm1234560621-prog/skydive-ds) | 1 | Python | OpenAI Skydive for Windows — Native Windows 10/11 ultra-low-latency AI Desktop Copilot & Accessibility Assistant powered by DeepSeek V4.1 Flash & 0.1s offline SenseVoice STT. |
